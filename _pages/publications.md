@@ -37,7 +37,7 @@ nav_order: 2
 }
 </style>
 
-<p><small>* Corresponding author.</small></p>
+<p><small>* Corresponding author. &nbsp; † Equal contribution.</small></p>
 
 <div class="publications">
 
